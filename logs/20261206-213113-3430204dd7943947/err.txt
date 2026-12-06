@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hn9r1h0k\main.py", line 1, in <module>
+    num = list(map(int(), input().split()))
+TypeError: 'int' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cgwb9mf4\main.py", line 1, in <module>
+    num = list(map(int(), input().split()))
+TypeError: 'int' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ieglh64g\main.py", line 1, in <module>
+    num = list(map(int(), input().split()))
+TypeError: 'int' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zl7jq5xy\main.py", line 1, in <module>
+    num = list(map(int(), input().split()))
+TypeError: 'int' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zmyehxin\main.py", line 1, in <module>
+    num = list(map(int(), input().split()))
+TypeError: 'int' object is not callable

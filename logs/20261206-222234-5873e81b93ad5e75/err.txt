@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-3no9nq6f\main.py", line 3
+    print(t[0], t[-1]), t[::-1])
+                               ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1g996hns\main.py", line 3
+    print(t[0], t[-1]), t[::-1])
+                               ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-84mrmn9r\main.py", line 3
+    print(t[0], t[-1]), t[::-1])
+                               ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qvrcogpi\main.py", line 3
+    print(t[0], t[-1]), t[::-1])
+                               ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u0d8yka0\main.py", line 3
+    print(t[0], t[-1]), t[::-1])
+                               ^
+SyntaxError: unmatched ')'

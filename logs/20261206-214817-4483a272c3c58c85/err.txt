@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dco17ekg\main.py", line 5
+    dem{'negatives'} += 1
+       ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pjd5j449\main.py", line 5
+    dem{'negatives'} += 1
+       ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k4e_5bit\main.py", line 5
+    dem{'negatives'} += 1
+       ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-almtym8u\main.py", line 5
+    dem{'negatives'} += 1
+       ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i_p0umwa\main.py", line 5
+    dem{'negatives'} += 1
+       ^
+SyntaxError: invalid syntax
