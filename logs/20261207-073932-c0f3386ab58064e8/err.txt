@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-4vyj126y\main.py", line 7, in <module>
+    xoay = n % k
+           ~~^~~
+ZeroDivisionError: division by zero

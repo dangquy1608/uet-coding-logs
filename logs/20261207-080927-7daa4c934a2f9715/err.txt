@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-024j0sep\main.py", line 8
+    pair = (nums[i], nums[j])      if pair not in pairs:
+                                                       ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6yo34nga\main.py", line 8
+    pair = (nums[i], nums[j])      if pair not in pairs:
+                                                       ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y8bywk4m\main.py", line 8
+    pair = (nums[i], nums[j])      if pair not in pairs:
+                                                       ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-17w08600\main.py", line 8
+    pair = (nums[i], nums[j])      if pair not in pairs:
+                                                       ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m_s4nzak\main.py", line 8
+    pair = (nums[i], nums[j])      if pair not in pairs:
+                                                       ^
+SyntaxError: invalid syntax

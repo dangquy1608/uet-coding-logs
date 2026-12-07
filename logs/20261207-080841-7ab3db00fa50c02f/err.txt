@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x8jl0uoq\main.py", line 7
+    if nums[i] + nums[j] == k
+                             ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-p3ko0f3w\main.py", line 7
+    if nums[i] + nums[j] == k
+                             ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xv_q8hkk\main.py", line 7
+    if nums[i] + nums[j] == k
+                             ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-iv2rf6rn\main.py", line 7
+    if nums[i] + nums[j] == k
+                             ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mrtc0mc1\main.py", line 7
+    if nums[i] + nums[j] == k
+                             ^
+SyntaxError: expected ':'

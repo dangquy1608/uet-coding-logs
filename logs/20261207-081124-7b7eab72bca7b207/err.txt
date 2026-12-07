@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j55ifndm\main.py", line 11, in <module>
+    pairs.sort(pair[0])
+    ~~~~~~~~~~^^^^^^^^^
+TypeError: sort() takes no positional arguments
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ijofv713\main.py", line 11, in <module>
+    pairs.sort(pair[0])
+    ~~~~~~~~~~^^^^^^^^^
+TypeError: sort() takes no positional arguments
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6d1wl7u6\main.py", line 11, in <module>
+    pairs.sort(pair[0])
+    ~~~~~~~~~~^^^^^^^^^
+TypeError: sort() takes no positional arguments
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y6x7kyyx\main.py", line 11, in <module>
+    pairs.sort(pair[0])
+    ~~~~~~~~~~^^^^^^^^^
+TypeError: sort() takes no positional arguments
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sojmnjpn\main.py", line 11, in <module>
+    pairs.sort(pair[0])
+               ^^^^
+NameError: name 'pair' is not defined. Did you mean: 'pairs'?
