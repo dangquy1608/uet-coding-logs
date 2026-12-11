@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x7dji3ni\main.py", line 1
+    def swap(x, y) -> int
+                         ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5fbfrpoj\main.py", line 1
+    def swap(x, y) -> int
+                         ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zifjsryq\main.py", line 1
+    def swap(x, y) -> int
+                         ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n9jgypwa\main.py", line 1
+    def swap(x, y) -> int
+                         ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bb4dl9or\main.py", line 1
+    def swap(x, y) -> int
+                         ^
+SyntaxError: expected ':'

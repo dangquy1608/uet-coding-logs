@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zbpx1l8s\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-s6z8hewv\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cveat5nx\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r8_eh4w3\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8dwq8smj\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-s1c_b3cq\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-se30ejhm\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w0wetioe\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2_pphact\main.py", line 4
+    def uses_all(word: str, required: str) -> bool:
+    ^^^
+IndentationError: expected an indented block after function definition on line 1

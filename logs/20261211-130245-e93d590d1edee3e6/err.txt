@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5_ipg6mr\main.py", line 1, in <module>
+    a1, b1, c1 = map(int, input().split())
+    ^^^^^^^^^^
+ValueError: too many values to unpack (expected 3)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-la81sadc\main.py", line 1, in <module>
+    a1, b1, c1 = map(int, input().split())
+    ^^^^^^^^^^
+ValueError: too many values to unpack (expected 3)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-io3v7wiw\main.py", line 1, in <module>
+    a1, b1, c1 = map(int, input().split())
+    ^^^^^^^^^^
+ValueError: too many values to unpack (expected 3)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z461puse\main.py", line 1, in <module>
+    a1, b1, c1 = map(int, input().split())
+    ^^^^^^^^^^
+ValueError: too many values to unpack (expected 3)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ma1j0x0w\main.py", line 1, in <module>
+    a1, b1, c1 = map(int, input().split())
+    ^^^^^^^^^^
+ValueError: too many values to unpack (expected 3)

@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0itcr8jq\main.py", line 7
+    if (a[i] == a[j]) != (b[i] == b[j])
+                                       ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gr2k74cy\main.py", line 7
+    if (a[i] == a[j]) != (b[i] == b[j])
+                                       ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i0xzwbof\main.py", line 7
+    if (a[i] == a[j]) != (b[i] == b[j])
+                                       ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uuq3lmhs\main.py", line 7
+    if (a[i] == a[j]) != (b[i] == b[j])
+                                       ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x_upo1dj\main.py", line 7
+    if (a[i] == a[j]) != (b[i] == b[j])
+                                       ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z61gbgu2\main.py", line 7
+    if (a[i] == a[j]) != (b[i] == b[j])
+                                       ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8a3qurv4\main.py", line 7
+    if (a[i] == a[j]) != (b[i] == b[j])
+                                       ^
+SyntaxError: expected ':'

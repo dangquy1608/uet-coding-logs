@@ -1,0 +1,6 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ibwp2z43\main.py", line 14, in <module>
+    print(tong)
+          ^^^^
+NameError: name 'tong' is not defined
